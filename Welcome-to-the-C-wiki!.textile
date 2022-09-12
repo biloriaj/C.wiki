@@ -32,4 +32,6 @@ int main() {
 }
 
 
+"CS50 Manual Pages":https://manual.cs50.io/
+
 
